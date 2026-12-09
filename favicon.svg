@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="graphite" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4b5563"/>
+      <stop offset="1" stop-color="#242f42"/>
+    </linearGradient>
+    <linearGradient id="copper" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f59e0b"/>
+      <stop offset="1" stop-color="#d97706"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="92" fill="#111827"/>
+  <g transform="translate(-19.3,28.9) scale(3.85)">
+<path d="M60,42 C60,24 74,15 90,17" fill="none" stroke="#d97706" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="97" cy="18" r="7.5" fill="none" stroke="#d97706" stroke-width="5"/>
+  <rect x="36" y="40" width="48" height="12" rx="3" fill="url(#copper)"/>
+  <rect x="36" y="52" width="48" height="58" rx="4" fill="url(#graphite)"/>
+  <rect x="36" y="68" width="48" height="3" fill="#000000" opacity="0.28"/>
+  <rect x="36" y="90" width="48" height="3" fill="#000000" opacity="0.28"/>
+  <rect x="40" y="52" width="9" height="58" fill="#ffffff" opacity="0.07"/>
+  </g>
+</svg>

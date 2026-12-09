@@ -1,0 +1,64 @@
+# CBrush
+
+> Supplier-direct replacement carbon brushes for distributors, importers and repair shops, with cross-reference support for 210 OEM part numbers. A US brand operated by SortLease LLC, Sheridan, Wyoming.
+
+## Key facts
+- CBrush supplies replacement carbon brushes for power tools, automotive starters and alternators, washing machines, vacuum and blower motors, golf cart starter-generators and industrial motors.
+- Buyers: importers, distributors, repair networks, fleets and online parts sellers. Built for wholesale and stocking orders, not single home-repair pairs.
+- Typical MOQs start from 100 pcs for standard sizes, confirmed by RFQ; custom-pressed sizes, special grades and private-label packaging carry higher minimums.
+- Samples first, in plain packaging; bulk production follows the approved sample.
+- Tiered per-SKU pricing, quoted on request (no public price list). Mixed sizes consolidate into one shipment.
+- Delivery: EXW/FOB China as standard; DDP to a US warehouse available on request for stocking orders. Payment by bank transfer against a proforma invoice.
+- Cross-reference: send an OEM part number, a brand and model, or photos and measurements (thickness × width × length) of the old brush.
+- Sourcing: established carbon-brush factories in China; CBrush runs the US-facing side (matching, sampling, quality checks, consolidated shipping).
+- Wind turbine brushes: generator slip-ring, pitch-motor, yaw-drive and shaft grounding brushes for Vestas, GE Wind, Siemens Gamesa, Nordex and Enercon, matched by sample or drawing (no fixed part-number list).
+- Operator: SortLease LLC, 30 North Gould Street, Ste R, Sheridan, WY 82801, USA. Contact: sales@cbrush.us, WhatsApp +1 (775) 203-1030.
+- Brand names and OEM part numbers are used for identification only; CBrush is not affiliated with or endorsed by those manufacturers.
+
+## Buying
+- [Contact CBrush | Request a Quote](https://cbrush.us/contact/): Request a carbon brush quote or the catalogue: email sales@cbrush.us or WhatsApp +1 (775) 203-1030. US-based, same-business-day replies.
+- [Carbon Brush Distributor Program](https://cbrush.us/distributors/): Become a CBrush distributor: supplier-direct supply, cross-reference support, private-label kits and open territories for aftermarket parts distributors.
+- [Private Label Carbon Brushes & Brush Kits](https://cbrush.us/private-label/): Your-brand carbon brushes and multi-size brush kits: 10/20/40/60-piece assortments, branded packaging with production orders, OEM pressed-to-size brushes.
+- [Wholesale Carbon Brushes in Bulk](https://cbrush.us/wholesale/): Bulk and wholesale carbon brushes for importers, distributors and repair networks. Supplier-direct tier pricing, samples first, DDP to the US on request.
+
+## Finding the right brush
+- [Carbon Brush Cross-Reference by OEM Part Number](https://cbrush.us/cross-reference/): Send an OEM part number, tool model or photos of the old brush — we cross-reference Makita CB-series, Bosch, DeWalt, Milwaukee, Hitachi and more.
+- [GE 323B7988P005 Exciter Carbon Brush](https://cbrush.us/ge-323b7988p005-carbon-brush/): Compatible replacement carbon brush for GE 323B7988P005 (Helwig 10-151039-198-4-01, Grade H704), 100 x 38.1 x 25.4 mm, for GE 7FA / 7FH2 generator exciters. The OEM part remains an active Helwig product. Pricing by quotation; datasheet and test report on request.
+- [Carbon Brush Grades: Electrographite, Metal Graphite](https://cbrush.us/grades/): A plain-English guide to carbon brush grades: carbon-graphite, electrographite, resin-bonded and metal graphite — what each suits, and how grade matching works.
+- [How to Measure a Carbon Brush (T×W×L, Springs)](https://cbrush.us/guides/how-to-measure/): Measure a carbon brush with calipers — thickness, width, length — and record the spring, shunt wire and terminal so the replacement matches first time.
+- [Carbon Brush Size Chart & Size Finder](https://cbrush.us/sizes/): Find your carbon brush size: how T×W×L measuring works, the 6 mm replacement rule, an interactive size finder, verified standard sizes and assortment kit codes.
+- [Wind Turbine Carbon Brushes](https://cbrush.us/wind-turbine-carbon-brushes/): Replacement carbon brushes for wind turbines — generator slip ring, pitch, yaw and shaft grounding — for Vestas, GE Wind, Siemens Gamesa, Nordex and Enercon. Matched by sample or drawing; pricing by quotation.
+
+## OEM part-number library (210 references)
+- [Golf Cart Motor Brushes by OEM Part Number](https://cbrush.us/models/golf-cart/): Carbon brush model library: golf cart motor brushes - 14 OEM references (Club Car, E-Z-GO, Yamaha) with sizes. Ask per model for supplier-direct pricing.
+- [Carbon Brush Model Library | 210 OEM References - CBrush](https://cbrush.us/models/): Search 210 carbon brush OEM references: power tools, starters & alternators, washing machines, vacuum motors and golf carts. Supplier-direct sourcing.
+- [Power Tool Carbon Brushes by OEM Part Number](https://cbrush.us/models/power-tools/): 138 power tool carbon brush OEM references — Makita, Bosch, DeWalt, Milwaukee, Hitachi, Black+Decker, Metabo, Ryobi and more — with sizes. Ask per model.
+- [Starter & Alternator Brushes by OEM Part Number](https://cbrush.us/models/starter-alternator/): 23 starter and alternator brush OEM references — Bosch, Delco Remy, Denso, Magneti Marelli, Valeo — with sizes. Ask per model for supplier-direct pricing.
+- [Vacuum Motor Brushes by OEM Part Number](https://cbrush.us/models/vacuum/): 17 vacuum and blower motor brush OEM references — Ametek Lamb, Electrolux, Eureka, Hoover, Kirby — with sizes. Ask per model for supplier-direct pricing.
+- [Washing Machine Motor Brushes by OEM Part No.](https://cbrush.us/models/washing-machine/): 18 washing machine motor brush OEM references — Bosch/Siemens, Electrolux, LG, Miele, Samsung, Whirlpool and more — with sizes. Ask per model.
+- [All references as CSV](https://cbrush.us/models/cbrush-oem-references.csv)
+
+## Applications
+- [Golf Cart Starter-Generator Brushes, Club Car & EZGO](https://cbrush.us/applications/golf-cart/): Wholesale starter-generator brushes for Club Car and EZGO gas golf carts: symptoms of wear, brush sets, and stocking supply for cart shops, dealers and fleets.
+- [Power Tool Carbon Brushes by Brand](https://cbrush.us/applications/power-tools/): Replacement carbon brushes for Makita, Bosch, DeWalt, Milwaukee and Hitachi drills, grinders, saws and hammers. Worn-brush symptoms and auto-cutoff brushes.
+- [Starter Motor & Alternator Brushes for Rebuilders](https://cbrush.us/applications/starter-alternator/): Wholesale starter motor and alternator brushes: metal-graphite grades for high current, brush sets and holder assemblies for automotive electrical rebuilders.
+- [Vacuum & Blower Motor Brushes (Ametek Lamb)](https://cbrush.us/applications/vacuum/): Replacement brushes for vacuum and blower motors, including Ametek Lamb type motors in central vacs, shop vacs and carpet machines. For repair shops.
+- [Washing Machine Carbon Brushes: the No-Spin Fix](https://cbrush.us/applications/washing-machine/): Washer motor brushes: the classic cause of a drum that will not spin. Symptoms, how to measure, and a replacement overview for parts distributors and repairers.
+
+## Wind turbines
+- [Wind Turbine Carbon Brushes](https://cbrush.us/wind-turbine-carbon-brushes/): Replacement carbon brushes for wind turbines — generator slip ring, pitch, yaw and shaft grounding — for Vestas, GE Wind, Siemens Gamesa, Nordex and Enercon. Matched by sample or drawing; pricing by quotation.
+- [Vestas Wind Turbine Carbon Brushes](https://cbrush.us/wind-turbine-carbon-brushes/vestas/): Replacement brushes for Vestas V52–V110 wind turbines — generator, grounding and pitch-motor brushes, matched by sample or aftermarket reference.
+- [GE Wind Turbine Carbon Brushes](https://cbrush.us/wind-turbine-carbon-brushes/ge-wind/): Replacement brushes for GE Vernova 1.X, 2.X and 3.X wind turbines — generator slip ring, phase and pitch brushes, matched by sample or reference.
+- [Siemens Gamesa Wind Turbine Brushes](https://cbrush.us/wind-turbine-carbon-brushes/siemens-gamesa/): Replacement brushes for Siemens Gamesa wind turbines — generator slip ring, pitch and grounding duties, matched by sample or drawing.
+- [Nordex Wind Turbine Brushes](https://cbrush.us/wind-turbine-carbon-brushes/nordex/): Replacement brushes for Nordex wind turbines — generator slip ring, pitch and grounding duties, matched by sample, drawing or old brush.
+- [Enercon Wind Turbine Brushes](https://cbrush.us/wind-turbine-carbon-brushes/enercon/): Enercon turbines are direct drive — no DFIG generator brushes. Pitch slip-ring brushes for EP1–EP5 models, matched by sample or drawing.
+- [Wind Turbine Slip Ring Brushes](https://cbrush.us/wind-turbine-carbon-brushes/slip-ring-brushes/): Generator slip-ring brushes for DFIG wind turbines — replacement brushes for Vestas, GE Wind and Siemens Gamesa.
+- [Pitch and Yaw Motor Carbon Brushes](https://cbrush.us/wind-turbine-carbon-brushes/pitch-yaw-motor-brushes/): Pitch and yaw motor carbon brushes for wind turbines — replacement brushes for older brushed platforms.
+- [Wind Turbine Shaft Grounding Brushes](https://cbrush.us/wind-turbine-carbon-brushes/shaft-grounding-brushes/): Shaft grounding (earthing) brushes for wind turbines — silver and copper-graphite grades that protect bearings from stray currents.
+
+## Company
+- [About CBrush | A SortLease LLC Brand](https://cbrush.us/about/): CBrush is operated by SortLease LLC of Sheridan, Wyoming: US-based sourcing and service for carbon brushes, working with established factories in China.
+- [Supplier-Direct Replacement Carbon Brushes](https://cbrush.us/): Replacement carbon brushes for power tools, starters, alternators and industrial motors, supplier-direct. Cross-reference help, samples first, US service.
+
+## Full reference
+- [llms-full.txt](https://cbrush.us/llms-full.txt): every OEM reference and FAQ in plain text
